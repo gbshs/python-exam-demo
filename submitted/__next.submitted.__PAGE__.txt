@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22508,["/python-exam-demo/_next/static/chunks/04l-wa~djiqhs.js","/python-exam-demo/_next/static/chunks/0d3shmwh5_nmn.js","/python-exam-demo/_next/static/chunks/0slq560p3~e9h.js"],"default"]
+3:I[97367,["/python-exam-demo/_next/static/chunks/04l-wa~djiqhs.js","/python-exam-demo/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/python-exam-demo/_next/static/chunks/0slq560p3~e9h.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"je0vAea8Y33InLdjNe_GX"}
+5:null
